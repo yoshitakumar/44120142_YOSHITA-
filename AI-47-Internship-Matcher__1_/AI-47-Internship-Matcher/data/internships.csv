@@ -1,0 +1,121 @@
+internship_id,company,role,skills_required,mode,city,stipend,deadline
+INT001,Neural Nest,Python Developer,Python;SQL;Django;REST APIs,Onsite,Delhi,12000,2026-12-14
+INT002,Zenith Analytics,Data Analyst,SQL;Excel;Statistics;Power BI,Hybrid,Gurugram,8000,2026-10-26
+INT003,Mosaic Interactive,AI/ML Intern,Python;Machine Learning;NumPy;Deep Learning,Remote,Coimbatore,18000,2027-01-28
+INT004,NovaStack Labs,Web Developer,HTML;CSS;JavaScript;Node.js;REST APIs,Onsite,Hyderabad,9000,2027-01-14
+INT005,NovaStack Labs,Cloud Intern,AWS;Linux;Python;Kubernetes;Azure,Onsite,Kochi,16000,2027-01-10
+INT006,Pragati Software,Cybersecurity Intern,Networking;Linux;SIEM,Remote,Delhi,14000,2027-01-05
+INT007,Vega Cybersecurity,Java Developer,Java;SQL;Spring Boot;Git,Hybrid,Ahmedabad,11000,2027-01-19
+INT008,StackRiver,Data Science Intern,Python;Machine Learning;SQL;Data Visualization;Pandas,Onsite,Kolkata,17000,2026-12-07
+INT009,TerraByte Services,Frontend Developer,JavaScript;React;TypeScript;HTML,Onsite,Delhi,13000,2027-01-25
+INT010,Ocean Pearl Digital,Backend Developer,Node.js;SQL;Docker;Express;REST APIs,Remote,Ahmedabad,12000,2027-01-26
+INT011,StackRiver,DevOps Intern,Linux;Docker;Kubernetes;Python,Remote,Chennai,12000,2027-01-12
+INT012,Ignite Softworks,NLP Intern,Python;NLP;Machine Learning;Deep Learning;PyTorch,Onsite,Delhi,27000,2027-01-20
+INT013,Vega Cybersecurity,Mobile App Developer,Flutter;Dart;Firebase;Git,Hybrid,Delhi,17000,2026-12-26
+INT014,Orchid AI Labs,UI/UX Design Intern,Figma;UI Design;HTML;User Research;Adobe XD,Remote,Hyderabad,5000,2026-11-17
+INT015,PrimeLogic Solutions,Business Analyst Intern,Excel;SQL;Statistics;Power BI,Remote,Kochi,14000,2027-02-13
+INT016,PixelForge Studios,Python Developer,Python;SQL;REST APIs;Django;Git,Onsite,Gurugram,14000,2026-12-26
+INT017,Ocean Pearl Digital,Data Analyst,SQL;Excel;Power BI;Python,Remote,Bengaluru,13000,2026-12-07
+INT018,Veda Analytics,AI/ML Intern,Python;Machine Learning;NumPy,Onsite,Delhi,10000,2026-12-14
+INT019,Kodiak Systems,Web Developer,HTML;CSS;JavaScript;Node.js,Hybrid,Jaipur,11000,2027-01-18
+INT020,BlueOrbit Technologies,Cloud Intern,AWS;Linux;Azure,Remote,Chennai,10000,2027-02-13
+INT021,Cobalt Compute,Cybersecurity Intern,Networking;Linux;SIEM,Remote,Mumbai,9000,2026-12-27
+INT022,Mosaic Interactive,Java Developer,Java;SQL;Maven;Git;REST APIs,Onsite,Hyderabad,21000,2027-01-15
+INT023,Monsoon Data Works,Data Science Intern,Python;Machine Learning;Scikit-learn,Onsite,Delhi,13000,2026-11-21
+INT024,Marina Digital,Frontend Developer,JavaScript;React;TypeScript;Tailwind CSS,Onsite,Kochi,16000,2026-12-21
+INT025,FinSpark Labs,Backend Developer,Node.js;SQL;Docker,Remote,Pune,18000,2027-01-17
+INT026,CodeCrest,DevOps Intern,Linux;Docker;AWS,Hybrid,Mumbai,11000,2027-01-16
+INT027,BlueOrbit Technologies,NLP Intern,Python;NLP;Hugging Face;Machine Learning;Deep Learning,Onsite,Hyderabad,26000,2027-02-04
+INT028,Veda Analytics,Mobile App Developer,Flutter;Dart;Firebase;REST APIs;Kotlin,Hybrid,Gurugram,17000,2026-12-18
+INT029,Vega Cybersecurity,UI/UX Design Intern,Figma;UI Design;User Research;Prototyping;HTML,Remote,Coimbatore,11000,2026-12-21
+INT030,Himalaya Infotech,Business Analyst Intern,Excel;SQL;Power BI;Communication,Hybrid,Kolkata,16000,2026-10-27
+INT031,Quantum Leaf,Python Developer,Python;SQL;Pandas;Git,Onsite,Pune,18000,2026-12-20
+INT032,Pragati Software,Data Analyst,SQL;Excel;Power BI;Data Visualization;Python,Hybrid,Pune,12000,2027-01-03
+INT033,Kaveri Software,AI/ML Intern,Python;Machine Learning;TensorFlow;PyTorch,Hybrid,Kochi,21000,2027-01-27
+INT034,TerraByte Services,Web Developer,HTML;CSS;JavaScript;REST APIs;React,Hybrid,Gurugram,10000,2026-12-30
+INT035,Tamarind Tech,Cloud Intern,AWS;Linux;Python,Remote,Ahmedabad,16000,2027-02-18
+INT036,Ignite Softworks,Cybersecurity Intern,Networking;Linux;SIEM;Ethical Hacking,Remote,Mumbai,6000,2027-02-07
+INT037,DataHarbor,Java Developer,Java;SQL;Maven;Hibernate,Onsite,Ahmedabad,12000,2026-11-22
+INT038,Neural Nest,Data Science Intern,Python;Machine Learning;SQL;Statistics,Onsite,Mumbai,17000,2026-12-07
+INT039,Echo Analytics,Frontend Developer,JavaScript;React;Tailwind CSS;TypeScript;CSS,Onsite,Jaipur,17000,2027-02-01
+INT040,NovaStack Labs,Backend Developer,Node.js;SQL;Docker;Git;REST APIs,Onsite,Noida,14000,2027-01-25
+INT041,Monsoon Data Works,DevOps Intern,Linux;Docker;Kubernetes,Hybrid,Delhi,24000,2026-12-27
+INT042,Zenith Analytics,NLP Intern,Python;NLP;PyTorch,Onsite,Thiruvananthapuram,24000,2027-01-10
+INT043,FinSpark Labs,Mobile App Developer,Flutter;Dart;Kotlin;Firebase;Git,Onsite,Pune,18000,2026-11-01
+INT044,Monsoon Data Works,UI/UX Design Intern,Figma;UI Design;HTML;User Research;Adobe XD,Onsite,Chennai,11000,2026-12-31
+INT045,Himalaya Infotech,Business Analyst Intern,Excel;SQL;Power BI;Communication;Tableau,Hybrid,Mumbai,14000,2026-11-17
+INT046,BrightPath Tech,Python Developer,Python;SQL;REST APIs,Onsite,Hyderabad,19000,2026-11-17
+INT047,Helix Robotics Software,Data Analyst,SQL;Excel;Statistics;Power BI,Remote,Noida,12000,2027-01-09
+INT048,BlueOrbit Technologies,AI/ML Intern,Python;Machine Learning;PyTorch;TensorFlow;Pandas,Onsite,Indore,21000,2027-02-17
+INT049,Neural Nest,Web Developer,HTML;CSS;JavaScript;REST APIs;React,Onsite,Mumbai,9000,2027-01-14
+INT050,CodeCrest,Cloud Intern,AWS;Linux;Kubernetes;Python,Onsite,Chennai,10000,2026-12-08
+INT051,Deccan Dataworks,Cybersecurity Intern,Networking;Linux;Python;Cryptography;SIEM,Remote,Delhi,6000,2027-01-14
+INT052,DataHarbor,Java Developer,Java;SQL;Maven;Git,Onsite,Delhi,20000,2027-02-09
+INT053,CloudNimbus Solutions,Data Science Intern,Python;Machine Learning;SQL;Statistics,Onsite,Bengaluru,15000,2026-12-11
+INT054,Marina Digital,Frontend Developer,JavaScript;React;Tailwind CSS,Remote,Bengaluru,6000,2027-02-10
+INT055,SilverLine Networks,Backend Developer,Node.js;SQL;Git;REST APIs;MongoDB,Hybrid,Hyderabad,18000,2027-01-09
+INT056,Helix Robotics Software,DevOps Intern,Linux;Docker;Jenkins;Git;Python,Remote,Bengaluru,11000,2027-01-27
+INT057,Neural Nest,NLP Intern,Python;NLP;Pandas,Hybrid,Gurugram,25000,2027-01-02
+INT058,Trident Cloud,Mobile App Developer,Flutter;Dart;Android;Git;REST APIs,Onsite,Gurugram,13000,2026-12-12
+INT059,Ignite Softworks,UI/UX Design Intern,Figma;UI Design;CSS;User Research,Remote,Hyderabad,12000,2027-01-12
+INT060,Ignite Softworks,Business Analyst Intern,Excel;SQL;Tableau,Hybrid,Bengaluru,12000,2026-11-07
+INT061,Vega Cybersecurity,NLP Intern,Python;NLP;Pandas,Hybrid,Kochi,25000,2027-01-08
+INT062,Saffron Systems,NLP Intern,Python;NLP;Hugging Face;Machine Learning;Deep Learning,Remote,Chennai,25000,2026-11-25
+INT063,InfraWave,Business Analyst Intern,Excel;SQL;Statistics,Hybrid,Chennai,16000,2027-01-05
+INT064,Banyan Cloud,Python Developer,Python;SQL;Pandas;Django;Git,Onsite,Bengaluru,11000,2027-01-12
+INT065,Himalaya Infotech,Business Analyst Intern,Excel;SQL;Statistics;Power BI,Hybrid,Delhi,11000,2027-01-29
+INT066,TerraByte Services,DevOps Intern,Linux;Docker;AWS;Git,Onsite,Pune,24000,2027-02-13
+INT067,Zephyr Apps,Python Developer,Python;SQL;Pandas;REST APIs;Flask,Remote,Chennai,6000,2027-01-08
+INT068,Kodiak Systems,Web Developer,HTML;CSS;JavaScript;Git;React,Onsite,Indore,15000,2027-02-05
+INT069,Quantum Leaf,Cybersecurity Intern,Networking;Linux;Ethical Hacking;Wireshark,Hybrid,Hyderabad,10000,2027-01-14
+INT070,Zenith Analytics,Web Developer,HTML;CSS;JavaScript;Bootstrap;Node.js,Remote,Chennai,13000,2026-12-19
+INT071,Zephyr Apps,Cloud Intern,AWS;Linux;Networking;Azure;Python,Onsite,Indore,19000,2027-02-09
+INT072,PrimeLogic Solutions,Business Analyst Intern,Excel;SQL;Tableau,Onsite,Coimbatore,15000,2027-02-12
+INT073,Quantum Leaf,Business Analyst Intern,Excel;SQL;Power BI,Remote,Coimbatore,14000,2026-11-18
+INT074,FinSpark Labs,UI/UX Design Intern,Figma;UI Design;Adobe XD;User Research;CSS,Hybrid,Delhi,11000,2027-01-05
+INT075,Neural Nest,Web Developer,HTML;CSS;JavaScript;Git,Hybrid,Thiruvananthapuram,12000,2027-01-21
+INT076,Cobalt Compute,Cybersecurity Intern,Networking;Linux;Ethical Hacking,Onsite,Noida,8000,2027-01-27
+INT077,TerraByte Services,Business Analyst Intern,Excel;SQL;Tableau;Statistics,Hybrid,Hyderabad,8000,2026-12-31
+INT078,BlueOrbit Technologies,UI/UX Design Intern,Figma;UI Design;HTML;User Research,Hybrid,Pune,9000,2027-02-15
+INT079,Ignite Softworks,Python Developer,Python;SQL;FastAPI;Pandas;Flask,Remote,Bengaluru,6000,2027-01-02
+INT080,Echo Analytics,Java Developer,Java;SQL;Hibernate;Git,Remote,Noida,17000,2026-11-19
+INT081,Deccan Dataworks,Frontend Developer,JavaScript;React;Git;TypeScript;Tailwind CSS,Hybrid,Bengaluru,7000,2027-02-02
+INT082,Marina Digital,Web Developer,HTML;CSS;JavaScript;REST APIs;Node.js;React,Hybrid,Bengaluru,14000,2027-01-07
+INT083,Deccan Dataworks,Backend Developer,Node.js;SQL;Docker;Git,Onsite,Indore,17000,2027-02-08
+INT084,Kodiak Systems,UI/UX Design Intern,Figma;UI Design;Prototyping,Hybrid,Delhi,14000,2026-12-12
+INT085,Cobalt Compute,NLP Intern,Python;NLP;PyTorch,Hybrid,Bengaluru,21000,2027-01-09
+INT086,Himalaya Infotech,Data Science Intern,Python;Machine Learning;Data Visualization;Scikit-learn;Pandas,Onsite,Kochi,24000,2027-01-12
+INT087,Ocean Pearl Digital,AI/ML Intern,Python;Machine Learning;NumPy,Hybrid,Thiruvananthapuram,25000,2026-12-21
+INT088,Zephyr Apps,NLP Intern,Python;NLP;Pandas;Deep Learning,Onsite,Coimbatore,21000,2026-11-01
+INT089,DataHarbor,UI/UX Design Intern,Figma;UI Design;User Research;HTML,Remote,Pune,13000,2026-12-16
+INT090,Spectrum Soft,Backend Developer,Node.js;SQL;REST APIs,Hybrid,Coimbatore,13000,2026-11-17
+INT091,Monsoon Data Works,DevOps Intern,Linux;Docker;CI/CD;Git;Jenkins,Onsite,Delhi,10000,2027-01-28
+INT092,Quantum Leaf,Data Science Intern,Python;Machine Learning;Pandas;Statistics;Data Visualization,Hybrid,Hyderabad,13000,2027-01-06
+INT093,FinSpark Labs,Business Analyst Intern,Excel;SQL;Statistics;Communication;Power BI,Hybrid,Gurugram,10000,2026-12-19
+INT094,Mosaic Interactive,NLP Intern,Python;NLP;Pandas;PyTorch;Deep Learning,Onsite,Kolkata,17000,2027-01-26
+INT095,Kodiak Systems,Business Analyst Intern,Excel;SQL;Communication,Onsite,Gurugram,10000,2026-12-04
+INT096,Ocean Pearl Digital,Web Developer,HTML;CSS;JavaScript;Git,Hybrid,Kolkata,8000,2026-12-07
+INT097,Saffron Systems,Backend Developer,Node.js;SQL;Express;Docker;Git,Hybrid,Gurugram,15000,2027-01-13
+INT098,Deccan Dataworks,Frontend Developer,JavaScript;React;HTML;TypeScript;Tailwind CSS,Remote,Gurugram,13000,2026-11-25
+INT099,StackRiver,DevOps Intern,Linux;Docker;Jenkins,Onsite,Kolkata,17000,2027-01-02
+INT100,TerraByte Services,Cybersecurity Intern,Networking;Linux;Cryptography,Onsite,Mumbai,12000,2026-12-14
+INT101,Saffron Systems,Backend Developer,Node.js;SQL;REST APIs;MongoDB;Docker,Remote,Pune,20000,2027-01-10
+INT102,Helix Robotics Software,Mobile App Developer,Flutter;Dart;Kotlin,Onsite,Kolkata,11000,2026-11-06
+INT103,Cobalt Compute,Cloud Intern,AWS;Linux;Python,Remote,Kochi,15000,2027-02-15
+INT104,Lumen Learning Tech,DevOps Intern,Linux;Docker;CI/CD,Onsite,Mumbai,21000,2027-01-31
+INT105,Monsoon Data Works,Python Developer,Python;SQL;Pandas;Flask;Django,Hybrid,Hyderabad,11000,2027-01-24
+INT106,SilverLine Networks,Mobile App Developer,Flutter;Dart;Firebase,Remote,Gurugram,15000,2027-01-05
+INT107,CipherGuard Systems,Frontend Developer,JavaScript;React;Tailwind CSS,Hybrid,Hyderabad,12000,2027-02-15
+INT108,Spectrum Soft,Data Analyst,SQL;Excel;Python;Statistics;Power BI,Hybrid,Gurugram,15000,2026-12-28
+INT109,Spectrum Soft,Cybersecurity Intern,Networking;Linux;Cryptography;Python;Ethical Hacking,Onsite,Coimbatore,19000,2027-01-22
+INT110,Neural Nest,Mobile App Developer,Flutter;Dart;Git;Firebase,Remote,Pune,8000,2027-01-16
+INT111,Trident Cloud,Frontend Developer,JavaScript;React;TypeScript;Tailwind CSS,Onsite,Chandigarh,16000,2027-02-01
+INT112,BlueOrbit Technologies,UI/UX Design Intern,Figma;UI Design;HTML;Prototyping;Adobe XD,Hybrid,Bengaluru,5000,2026-12-30
+INT113,Deccan Dataworks,NLP Intern,Python;NLP;Deep Learning;Pandas;Hugging Face,Onsite,Kolkata,22000,2026-12-28
+INT114,Banyan Cloud,UI/UX Design Intern,Figma;UI Design;Adobe XD;HTML;CSS,Remote,Coimbatore,8000,2026-12-25
+INT115,FinSpark Labs,AI/ML Intern,Python;Machine Learning;PyTorch,Hybrid,Chennai,22000,2027-02-14
+INT116,Nimbus Innovations,Business Analyst Intern,Excel;SQL;Tableau;Statistics;Power BI,Hybrid,Noida,17000,2027-01-03
+INT117,FinSpark Labs,Cybersecurity Intern,Networking;Linux;Python;Cryptography,Remote,Delhi,11000,2026-12-16
+INT118,NovaStack Labs,Cloud Intern,AWS;Linux;Networking,Remote,Bengaluru,16000,2026-12-23
+INT119,StackRiver,Web Developer,HTML;CSS;JavaScript;REST APIs;Bootstrap;React,Onsite,Gurugram,10000,2027-02-17
+INT120,Marina Digital,Java Developer,Java;SQL;Git;Hibernate;Maven,Remote,Jaipur,17000,2026-12-01
