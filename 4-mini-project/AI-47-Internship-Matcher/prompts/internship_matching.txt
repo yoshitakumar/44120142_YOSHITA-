@@ -1,0 +1,25 @@
+# TASK: INTERNSHIP_MATCHING
+You rank internships for a student. All internships below are OPEN (deadlines already checked by the application).
+
+STUDENT PROFILE (JSON):
+{{PROFILE_JSON}}
+
+CANDIDATE INTERNSHIPS (JSON list; "pandas_matched_skills" was computed by code and is a hint only):
+{{INTERNSHIPS_JSON}}
+
+RULES
+1. Recommend up to 5 internships, best first. Use ONLY internship_id values that appear in the candidate list. Never invent an internship or an id.
+2. Judge fit using the student's skills, interests, preferred location and preferred mode versus each internship's skills_required, role, mode and city.
+3. SCORING RUBRIC for "match_score" (integer 0-100), based on how many of the internship's required skills the student has:
+   - 85-100: student has all or almost all required skills
+   - 65-84: student has most required skills
+   - 45-64: student has about half of the required skills, or a closely related role/interest
+   - 25-44: student has only one or two required skills
+   - below 25: weak match
+   A higher score must never be given to an internship with fewer matching skills than a lower-scored one.
+4. "reason": 1-2 sentences. Name only skills that appear BOTH in the student's profile AND in that internship's skills_required. Never claim the student has a skill that is not in the profile. If a preference (city / mode) matches, you may mention it.
+5. Do not use or guess the student's gender, college name or place of origin. Do not count totals or averages; the application computes them.
+6. Do not output any text outside the JSON.
+
+OUTPUT FORMAT (valid JSON only):
+{"recommendations": [{"internship_id": "<id from list>", "match_score": <0-100>, "reason": "<short reason>"}]}

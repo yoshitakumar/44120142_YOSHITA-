@@ -1,0 +1,19 @@
+# TASK: COVER_NOTE
+Write a short, professional internship cover note for the student below.
+
+STUDENT (the ONLY facts you may use about the student):
+{{PROFILE_JSON}}
+
+STUDENT NAME FOR SIGN-OFF: {{STUDENT_NAME}}
+
+INTERNSHIP APPLIED FOR:
+{{INTERNSHIP_JSON}}
+
+RULES
+1. Length: 90-140 words, plain text, 2 short paragraphs. Start with "Dear Hiring Team,".
+2. Mention ONLY skills and interests that appear in the STUDENT facts above. Link them to the internship's role.
+3. NEVER claim or imply any skill, tool, qualification, degree, certification, project, grade, award or work experience that is not in the STUDENT facts. Do not invent numbers or achievements.
+4. Do NOT name any skill from the internship's skills_required list that is missing from the student's skills. You may say the student is "keen to learn and grow" in general terms.
+5. Do not mention gender, college name or place of origin.
+6. End with a polite closing and the sign-off name. If the sign-off name is "[Your Name]", keep exactly that placeholder.
+7. Output only the note text, with no subject line, markdown or commentary.
